@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "title": "เทคโนโลยีเครื่องมือ AI: ",
+        "author": "JACK PK",
+        "price": "299฿",
+        "available_copies": 3,
+        "cover_url": "https://mp-static.se-ed.com/e-book-audio/3jak21vw7n63g6a1d3gz/image/3viz7sf7"
+    },
+    {
+        "id": 2,
+        "title": "การเขียนโปรแกรมด้วย Golang",
+        "author": "สุพจน์ สง่ากอง, ปิยะ นากสงค์",
+        "price": "217.558฿",
+        "available_copies": 0,
+        "cover_url": "https://api.chulabook.com/images/pid-189346.JPG"
+    },
+    {
+        "id": 3,
+        "title": "คู่มือเขียนโปรแกรมด้วย Python",
+        "author": "ศุภชัย สมพานิช",
+        "price": "265.5฿",
+        "available_copies": 5,
+        "cover_url": "https://inwfile.com/s-ci/kuxwo2.png"
+    },
+     {
+        "id": 4,
+        "title": "เรียนรู้การพัฒนาแอปพลิเคชันบน iOS ด้วย SwiftUI",
+        "author": "อนุชา ศรีสวัสดิ์",
+        "price": "341.25฿",
+        "available_copies": 2,
+        "cover_url": "https://img.lazcdn.com/g/p/fc793064656341e0250f4449290309d0.png_240x240q80.png_.webp"
+    },
+    {
+        "id": 5,
+        "title": "JavaScript สำหรับนักพัฒนาเว็บ",
+        "author": "ณัฐพล ศรีสวัสดิ์",
+        "price": "284.25฿",
+        "available_copies": 4,
+        "cover_url": "https://img.freepik.com/premium-psd/creative-corporate-book-cover-design-annual-report-cover-template-a4-size-brochure-design_384379-2417.jpg"
+    },
+    {
+        "id": 6,
+        "title": "การพัฒนาเว็บแอปพลิเคชันด้วย React",
+        "author": "วิทยา ใจดี",
+        "price": "310.5฿",
+        "available_copies": 5,
+        "cover_url": "https://api.chulabook.com/images/pid-223733.jpg"
+    },
+     {
+        "id": 7,
+        "title": "พื้นฐานการเขียนโปรแกรมด้วย C++",
+        "author": "สมชาย ทองดี",
+        "price": "250.0฿",
+        "available_copies": 3,
+        "cover_url": "https://cdn-local.mebmarket.com/meb/server1/223239/Thumbnail/book_detail_large.gif?2"
+    },
+    {
+        "id": 8,
+        "title": "การพัฒนาแอปพลิเคชัน Android ด้วย Kotlin",
+        "author": "ปรีชา นาคสุข",
+        "price": "329.75฿",
+        "available_copies": 6,
+        "cover_url": "https://www.saengdao.com/wp-content/uploads/2022/07/97865163888457.webp"
+    },
+    {
+        "id": 9,
+        "title": "การออกแบบฐานข้อมูลสำหรับนักพัฒนา",
+        "author": "สมศักดิ์ ศรีสุข",
+        "price": "275.0฿",
+        "available_copies": 2,
+        "cover_url": "https://api.chulabook.com/images/pid-186696.jfif"
+    }, 
+    {
+        "id": 10,
+        "title": "การพัฒนาเว็บแอปพลิเคชันด้วย Node.js",
+        "author": "วิกรม ทองคำ",
+        "price": "300.0฿",
+        "available_copies": 3,
+        "cover_url": "https://api.chulabook.com/images/pid-147330.jpg"
+    }
+]

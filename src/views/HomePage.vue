@@ -21,7 +21,7 @@
   </ion-page>
 </template>
 
-<script setup lang="ts">
+<script setup>
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/vue';
 </script>
 
@@ -45,7 +45,7 @@ import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/vue
   font-size: 16px;
   line-height: 22px;
   
-  color: #8c8c8c;
+  color: #a31919;
   
   margin: 0;
 }
